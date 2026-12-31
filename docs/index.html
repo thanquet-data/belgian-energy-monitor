@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Belgian Energy Weekly Monitor</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="plotly.min.js"></script>
+<script defer src="data.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body><main>
+<header><div><small><i>▥</i> BELGIUM &nbsp; / &nbsp; ELECTRICITY</small>
+<h1>Belgian Energy Weekly Monitor</h1>
+<p>Observed generation in the Belgian control area · Elia Open Data</p></div>
+<div class="period"><strong id="dates"></strong><p id="updated"></p></div></header>
+<div id="status">Waiting for validated data…</div>
+<section id="cards" aria-label="Weekly indicators"></section>
+<section class="plots">
+<article><h2>Weekly generation mix</h2><p>Observed output by source · GWh</p><div id="mix"></div></article>
+<article><h2>Daily generation</h2><p>Observed output · GWh per local day</p><div id="daily"></div></article>
+</section>
+<article><h2>Weekly trend</h2><p id="caption"></p><div id="trend"></div></article>
+<h2 class="notes">Week in review</h2><section id="insights"></section>
+<details open><summary>Coverage, method &amp; sources</summary>
+<p id="quality"></p>
+<p>Each Monday at 09:17 Brussels time the workflow is scheduled to check the previous 12 calendar weeks. A valid week requires every quarter-hour row for all 12 fuel pairs, ten fully measured series and at least one reading each day for offshore wind and pumped hydro. Missing readings are excluded. Observed totals, comparisons and wind + solar shares may be affected by gaps.</p>
+<p>Average MW × 0.25 hours ÷ 1,000 gives GWh. Monday–Sunday totals follow Europe/Brussels local time, including clock changes. The denominator includes all observed output, including storage generation. Wind + solar covers only those two sources. Figures measure generation, distinct from demand and installed capacity.</p>
+<p>Aggregated and converted from <a href="https://opendata.elia.be/explore/dataset/ods201/">Elia Transmission Belgium SA · ODS201</a> under the <a href="https://opendata.elia.be/pages/licence/">Elia Open Data Licence</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p></details>
+<footer><a href="https://thanquet-data.github.io/">← Back to portfolio</a><a href="https://github.com/thanquet-data/belgian-energy-monitor">View source code ↗</a></footer>
+</main></body></html>

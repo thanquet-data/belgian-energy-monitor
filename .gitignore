@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+/docs/plotly.min.js
+/docs/data.js
+/raw/
+*.tmp
+.env.*
